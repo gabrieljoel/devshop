@@ -1,7 +1,7 @@
 {
-  "recommendations": [
-    "bradlc.vscode-tailwindcss",
-    "budparr.language-hugo-vscode",
-    "tamasfe.even-better-toml"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
